@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10141d">
+  <meta name="description" content="Play Tic-Tac-Toe against an unbeatable minimax AI.">
+  <title>Gridlock — Tic-Tac-Toe AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <aside class="sidebar" aria-label="Game information">
+      <a class="brand" href="#" aria-label="Gridlock home"><span class="brand-mark">⌗</span><span>gridlock<span class="brand-dot">.</span></span></a>
+      <div class="side-label">PROJECT / 02</div>
+      <h1>Three in<br>a row.<br><span>Zero mercy.</span></h1>
+      <p class="intro">A classic game against an AI that thinks ahead. Can you find a way to win?</p>
+      <div class="side-divider"></div>
+      <div class="side-label">THE STRATEGY</div>
+      <ul class="features">
+        <li><span class="feature-icon">⌕</span><span><b>Minimax search</b><small>Explores every possible move</small></span></li>
+        <li><span class="feature-icon">◇</span><span><b>Optimal play</b><small>Win or force a draw</small></span></li>
+        <li><span class="feature-icon">↻</span><span><b>Fresh starts</b><small>Play again, switch sides</small></span></li>
+      </ul>
+      <div class="side-bottom"><span class="status-dot"></span> AI READY <span class="version">V1.0</span></div>
+    </aside>
+    <section class="workspace" aria-label="Tic-Tac-Toe game">
+      <header class="topbar"><div class="breadcrumb">PLAYGROUND <span>/</span> TIC-TAC-TOE AI</div><button class="reset-button" id="new-game" type="button"><span>↻</span> New game</button></header>
+      <div class="game-wrap">
+        <div class="game-heading"><div><div class="eyebrow">HUMAN VS MACHINE</div><h2>Make your move.</h2></div><div class="difficulty"><span class="status-dot"></span> MINIMAX · UNBEATABLE</div></div>
+        <div class="scoreboard" aria-label="Scoreboard">
+          <div class="score-card active" id="human-card"><span class="mark x-mark">×</span><span class="score-name">YOU</span><strong id="human-score">0</strong></div>
+          <div class="score-card draw-card"><span class="mark draw-mark">=</span><span class="score-name">DRAWS</span><strong id="draw-score">0</strong></div>
+          <div class="score-card" id="ai-card"><span class="mark o-mark">○</span><span class="score-name">ORBIT AI</span><strong id="ai-score">0</strong></div>
+        </div>
+        <div class="status-line" id="status-line" aria-live="polite"><span class="turn-indicator x-turn" id="turn-indicator">×</span><span id="status-text">Your turn — you're ×</span></div>
+        <div class="board" id="board" role="grid" aria-label="Tic-Tac-Toe board"></div>
+        <div class="game-controls"><div class="side-select" role="group" aria-label="Choose your mark"><span class="control-label">PLAY AS</span><button id="choose-x" class="side-button selected" type="button" aria-pressed="true">× <small>FIRST</small></button><button id="choose-o" class="side-button" type="button" aria-pressed="false">○ <small>SECOND</small></button></div><button id="rematch" class="rematch-button" type="button" disabled>↻ &nbsp; Rematch</button></div>
+        <p class="hint" id="hint">Tip: Take a corner or the center to start strong.</p>
+        <div class="footnote">BUILT WITH MINIMAX SEARCH <span>·</span> NO MOVES ARE LEFT TO CHANCE</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
